@@ -11,7 +11,7 @@ import { caricaListinoSalvato, ascoltaListino, listino } from './catalogo.js';
 import { rataMinimaTesto } from './moduli/riepilogo.js';
 import { collegaAgente } from './moduli/agente-viste.js';
 
-export const VERSIONE = '0.7.8';
+export const VERSIONE = '0.7.9';
 
 /* Rotte: modulo da caricare e posizione nel percorso del preventivo. */
 const ROTTE = {
@@ -21,6 +21,7 @@ const ROTTE = {
   pagamento: { titolo: 'Pagamento', modulo: './moduli/pagamento.js', passo: 'pagamento', nav: 'preventivo', descrizione: 'La rata di noleggio operativo per ogni durata, accanto al totale.' },
   invia: { titolo: 'Invia', modulo: './moduli/invia.js', passo: 'invia', nav: 'preventivo', descrizione: 'Stampa o condividi il preventivo unico.' },
   trasporto: { titolo: 'Solo trasporto', modulo: './moduli/trasporto.js', nav: 'home', descrizione: 'Quanto costa spedire? Scegli i prodotti e dove vanno consegnati.' },
+  margine: { titolo: 'Margine garantito', modulo: './moduli/margine.js', nav: 'home', descrizione: 'Dal margine che vuoi tenere allo sconto massimo sul listino.' },
   noleggio: { titolo: 'Solo rata noleggio', modulo: './moduli/noleggio.js', nav: 'home', descrizione: 'Rata del noleggio operativo BCC per un importo.' },
   archivio: { titolo: 'Archivio', modulo: './moduli/archivio.js', nav: 'archivio', descrizione: 'I preventivi salvati su questo dispositivo.' },
   documenti: { titolo: 'Documenti BCC', modulo: './moduli/documenti.js', nav: 'documenti', descrizione: 'Kit Noleggio Operativo: moduli per la pratica.' },

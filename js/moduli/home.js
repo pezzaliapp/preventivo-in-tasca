@@ -44,6 +44,14 @@ export function mostra(vista, app) {
         </span>
         <span class="scelta-freccia">${icona('freccia')}</span>
       </a>
+      <a class="scelta" href="#/margine">
+        <span class="scelta-icona">${icona('margine', 32)}</span>
+        <span>
+          <span class="scelta-titolo">Margine garantito</span>
+          <span class="scelta-testo">Dal margine che vuoi tenere allo sconto massimo sul listino.</span>
+        </span>
+        <span class="scelta-freccia">${icona('freccia')}</span>
+      </a>
       <a class="scelta" href="#/noleggio">
         <span class="scelta-icona">${icona('rata', 32)}</span>
         <span>

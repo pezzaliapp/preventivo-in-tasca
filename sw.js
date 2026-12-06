@@ -13,7 +13,7 @@
  *
  * A ogni modifica dei file dell'app: aggiornare VERSION qui e in versione.json.
  */
-const VERSION = 'pit-0.7.8';
+const VERSION = 'pit-0.7.9';
 const SHELL = [
   './',
   'index.html',
@@ -35,6 +35,7 @@ const SHELL = [
   'js/core/documento.js',
   'js/core/formato.js',
   'js/core/listino.js',
+  'js/core/margine.js',
   'js/core/migrazione.js',
   'js/core/noleggio.js',
   'js/core/preventivo.js',
@@ -42,6 +43,7 @@ const SHELL = [
   'js/moduli/home.js',
   'js/moduli/in-arrivo.js',
   'js/moduli/noleggio.js',
+  'js/moduli/margine.js',
   'js/moduli/documenti.js',
   'js/moduli/trasporto.js',
   'js/moduli/prodotti.js',

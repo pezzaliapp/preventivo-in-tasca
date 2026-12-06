@@ -8,6 +8,7 @@ const PERCORSI = {
   documenti: '<path d="M8 3h8l3 3v12H8z"/><path d="M5 6v15h11"/><path d="M11 10h5M11 13h5"/>',
   impostazioni: '<circle cx="12" cy="12" r="3.2"/><path d="M19.4 13.5a7.6 7.6 0 0 0 0-3l2-1.5-2-3.4-2.3 1a7.4 7.4 0 0 0-2.6-1.5L14.2 2.6h-4l-.3 2.5a7.4 7.4 0 0 0-2.6 1.5L5 5.6 3 9l2 1.5a7.6 7.6 0 0 0 0 3L3 15l2 3.4 2.3-1a7.4 7.4 0 0 0 2.6 1.5l.3 2.5h4l.3-2.5a7.4 7.4 0 0 0 2.6-1.5l2.3 1 2-3.4z"/>',
   camion: '<path d="M2.5 16.5v-11h11v11M13.5 9h4l3 4v3.5h-1.4M8.2 16.5h7.2"/><circle cx="6" cy="17" r="2"/><circle cx="17.2" cy="17" r="2"/>',
+  margine: '<path d="M5 19 19 5"/><circle cx="7" cy="7" r="2.5"/><circle cx="17" cy="17" r="2.5"/>',
   rata: '<rect x="3" y="5" width="18" height="15" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/><path d="M8 14.5h3M8 17h6"/>',
   freccia: '<path d="m9 5 7 7-7 7"/>',
   piu: '<path d="M12 5v14M5 12h14"/>',
